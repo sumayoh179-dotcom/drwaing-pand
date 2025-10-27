@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drawing Pad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Drawing Pad</h1>
+    <div class="toolbar">
+      <label>Color: <input type="color" id="color" value="#2222ff"></label>
+      <label>Brush: <input type="range" id="brush" min="2" max="32" value="6"></label>
+      <button id="eraser">Eraser</button>
+      <button id="clear">Clear</button>
+      <button id="save">Download</button>
+    </div>
+    <div class="pad-wrap">
+      <canvas id="pad" width="400" height="320"></canvas>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
